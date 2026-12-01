@@ -126,7 +126,7 @@ Umsetzung ohne das 14-MB-PDF:
 
 - Angebots-Sperre Dezember: Der Block enthält kein Angebot. Gate ok (Exit 0). Er kann auch im Dezember live gehen, ohne `angebots_sperre.py` zu berühren.
 - Privatanschrift: nicht betroffen (keine Anschrift im Block oder im PDF).
-- Heart Warrior UG: kommt nicht vor.
+- [frühere UG]: kommt nicht vor.
 - Code Chaos zweisprachig mit Englisch zuerst: erfüllt.
 - Messung danach: Die Zugriffe auf /bio/ sind zu gering für ein aussagekräftiges A/B. Beobachtet werden die GSC-Impressionen für „Tim Borchert“ / „Code Chaos“ und die Klicks auf den Byline-Link (`#autor`) ab Januar. **Stufe E.**
 

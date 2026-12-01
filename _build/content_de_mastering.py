@@ -4,11 +4,11 @@ DE_MASTERING = {
  "title": "Psytrance Mastering für Psycore, Hitech & Darkpsy ab 79 € | Code Chaos",
  "desc": "Genre-spezifisches Psytrance-Mastering für Psycore, Hitech und Darkpsy aus Hamburg. Single 79 €, Stem 129 €, EP 349 €, Album 629 €, unbegrenzte Korrekturen.",
  "faq": [
-   ("Was kostet Psytrance-Mastering?", "Single (Stereo Mastering) kostet 79 € pro Track, Stem Pro (Stem Mastering, bis 6 Stems) 129 € pro Track. Das EP-Paket umfasst bis zu 5 Tracks für 349 € (69,80 € pro Track, 46 € günstiger als fünf Singles), das Album-Paket bis zu 10 Tracks für 629 € (62,90 € pro Track, 161 € günstiger als zehn Singles). Alle Preise inkl. 19 % MwSt., Audio-Audit und unbegrenzter Korrekturen."),
+   ("Was kostet Psytrance-Mastering?", "Single (Stereo Mastering) kostet 79 € pro Track, Stem Pro (Stem Mastering, bis 6 Stems) 129 € pro Track. Das EP-Paket umfasst bis zu 5 Tracks für 349 € (69,80 € pro Track, 46 € günstiger als fünf Singles), das Album-Paket bis zu 10 Tracks für 629 € (62,90 € pro Track, 161 € günstiger als zehn Singles). Alle Preise inklusive Audio-Audit und unbegrenzter Korrekturen."),
    ("Was ist der Unterschied zwischen Stereo- und Stem-Mastering?", "Beim Stereo-Mastering schickst du einen fertigen Mixdown. Beim Stem-Mastering schickst du bis zu 6 Gruppen (z. B. Kick, Sub, Bass, Leads, Pads, FX), sodass Probleme in einzelnen Frequenzbereichen direkt gelöst werden können. Bei dichten Psycore- und Hitech-Mixen bringt Stem-Mastering meist das sauberere, lautere Ergebnis."),
    ("Wie bereite ich meine Dateien vor?", "Exportiere WAV oder AIFF in der Samplerate des Projekts, 24 oder 32 Bit, ohne Limiter oder Clipper auf dem Master-Bus und mit Peaks um -6 bis -3 dBFS. Stems sollten an derselben Position beginnen und mit allen Effekten exportiert sein. Leg gern einen Referenztrack bei."),
    ("Masterst du auch andere Genres als Psytrance?", "Ja. Schwerpunkt sind Psycore, Hitech und Darkpsy, aber elektronische Musik allgemein (Techno, Drum and Bass, Industrial, Experimental) ist willkommen. Nenn einfach Genre und Referenz in deiner Anfrage."),
-   ("Wie läuft Bezahlung und Lieferung?", "Bezahlt wird per Banküberweisung. Du entscheidest: Vorkasse oder Rechnung nach Fertigstellung. Nach deiner Anfrage bekommst du in der Regel innerhalb von 24–48 Stunden eine Antwort mit allen Details. Singles werden in 48–72 Stunden geliefert, EPs in 5–7 Tagen, Alben in 7–14 Tagen, als 24-bit WAV, 16-bit AIFF und 320 kbps MP3. Korrekturen sind unbegrenzt."),
+   ("Wie läuft Bezahlung und Lieferung?", "Bezahlt wird per Banküberweisung. Du hörst das Master zuerst und zahlst nach deiner Freigabe, die finalen Dateien kommen nach Zahlungseingang. Nach deiner Anfrage bekommst du in der Regel innerhalb von 24–48 Stunden eine Antwort mit allen Details. Singles werden in 48–72 Stunden geliefert, EPs in 5–7 Tagen, Alben in 7–14 Tagen, als 24-bit WAV, 16-bit AIFF und 320 kbps MP3. Korrekturen sind unbegrenzt."),
    ("Wer mastert die Tracks?", "Das Mastering macht Code Chaos (Tim Borchert), Hitech-, Psycore- und Darkpsy-Producer aus Hamburg mit über 24 Releases seit 2016 und Mitgründer des Labels Abstract Sound Design. Der Service heißt Code Chaos Mastering. Metal und Gothic mastert Tim Borchert unter dem Namen Polished Media (polished.media)."),
  ],
  "body": """<main id="main">
@@ -18,7 +18,7 @@ DE_MASTERING = {
     <span class="eyebrow">Code Chaos Mastering</span>
     <h1>Psytrance Mastering für Psycore, Hitech &amp; Darkpsy</h1>
     <div class="rule" aria-hidden="true"><i></i></div>
-    <p class="answer">Genre-spezifisches Mastering von einem aktiven Producer aus Hamburg: <strong>Single 79 €</strong>, <strong>Stem Mastering 129 €</strong>, <strong>EP bis 5 Tracks 349 €</strong>, <strong>Album bis 10 Tracks 629 €</strong>, inkl. MwSt., Audio-Audit und unbegrenzter Korrekturen. Gemacht für schnellen, dichten Psytrance zwischen 150 und 300 BPM, wo generisches Mastering die Kick plattdrückt und den Mix zu Brei macht.</p>
+    <p class="answer">Genre-spezifisches Mastering von einem aktiven Producer aus Hamburg: <strong>Single 79 €</strong>, <strong>Stem Mastering 129 €</strong>, <strong>EP bis 5 Tracks 349 €</strong>, <strong>Album bis 10 Tracks 629 €</strong>, inklusive Audio-Audit und unbegrenzter Korrekturen. Gemacht für schnellen, dichten Psytrance zwischen 150 und 300 BPM, wo generisches Mastering die Kick plattdrückt und den Mix zu Brei macht.</p>
     <div class="btns"><a class="btn btn-blood" href="#request">Mastering anfragen</a><a class="btn btn-ghost" href="#prices">Preise ansehen</a></div>
   </div>
 </section>
@@ -59,7 +59,7 @@ DE_MASTERING = {
           <tr><th scope="row"><a class="pick" href="#request" data-pick="EP Mastering, bis 5 Tracks (349 €)">EP · bis 5 Tracks<span aria-hidden="true"> →</span></a></th><td>349 €</td><td><s>395 €</s></td><td>46 € (~12 %)</td><td>69,80 €</td></tr>
           <tr><th scope="row"><a class="pick" href="#request" data-pick="Album Mastering, bis 10 Tracks (629 €)">Album · bis 10 Tracks<span aria-hidden="true"> →</span></a></th><td>629 €</td><td><s>790 €</s></td><td>161 € (~20 %)</td><td>62,90 €</td></tr>
         </tbody></table></div>
-        <p class="note">Paket anklicken, um es direkt im Formular auszuwählen. Alle Preise inkl. 19 % MwSt. Audio-Audit und unbegrenzte Korrekturen in jedem Paket. Zahlung per Banküberweisung, als Vorkasse oder auf Rechnung nach Fertigstellung. Lieferung: Single/Stem 48–72 h, EP 5–7 Tage, Album 7–14 Tage (Vinyl-Master auf Wunsch).</p>
+        <p class="note">Paket anklicken, um es direkt im Formular auszuwählen. Audio-Audit und unbegrenzte Korrekturen in jedem Paket. Zahlung per Banküberweisung nach deiner Freigabe des Masters. Lieferung: Single/Stem 48–72 h, EP 5–7 Tage, Album 7–14 Tage (Vinyl-Master auf Wunsch).</p>
       </div>
       <div>
         <h3>Zusatzleistungen</h3>
@@ -78,7 +78,7 @@ DE_MASTERING = {
     <h2 id="how-t">So läuft es ab</h2>
     <ol>
       <li><strong>Anfrage senden</strong> mit Genre, Anzahl der Tracks, Deadline und Referenztrack.</li>
-      <li><strong>Antwort bekommen</strong> mit allen Details und Upload-Link, meist innerhalb von 24–48 Stunden. Bezahlung per Banküberweisung, nach deiner Wahl als Vorkasse oder auf Rechnung nach Fertigstellung.</li>
+      <li><strong>Antwort bekommen</strong> mit allen Details und Upload-Link, meist innerhalb von 24–48 Stunden. Bezahlung per Banküberweisung nach deiner Freigabe des Masters.</li>
       <li><strong>Dateien hochladen:</strong> WAV oder AIFF, 24 oder 32 Bit, kein Limiter auf dem Master-Bus, Peaks um -6 bis -3 dBFS. Stems am selben Startpunkt.</li>
       <li><strong>Master erhalten</strong> als 24-bit WAV, 16-bit AIFF und 320 kbps MP3, bereit für Bandcamp, SoundCloud, Spotify und Labels: Singles in 48–72 h, EPs in 5–7 Tagen, Alben in 7–14 Tagen.</li>
       <li><strong>Korrekturen</strong> sind unbegrenzt, in jedem Paket.</li>
@@ -122,7 +122,7 @@ FORM_DE = """<form class="form" action="https://formspree.io/f/mojkqopj" method=
       <div><label for="de-msg">NACHRICHT</label><textarea id="de-msg" name="message" rows="4" placeholder="Genre, Referenztrack, Deadline…"></textarea></div>
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <input type="hidden" name="_subject" value="Neue Mastering-Anfrage (DE /mastering/) · Code Chaos">
-      <p class="assure">Unverbindlich anfragen: Du bekommst meist innerhalb von 24–48 Stunden eine Antwort mit allen Details. Bezahlt wird erst nach deiner Zusage, per Vorkasse oder auf Rechnung nach Fertigstellung.</p>
+      <p class="assure">Unverbindlich anfragen: Du bekommst meist innerhalb von 24–48 Stunden eine Antwort mit allen Details. Bezahlt wird erst nach deiner Freigabe des Masters, die finalen Dateien kommen nach Zahlungseingang.</p>
       <div><button class="btn btn-blood" type="submit">Anfrage senden</button></div>
       <p class="note">Deine Angaben werden über Formspree übermittelt und nur zur Beantwortung deiner Anfrage genutzt. Mehr in der <a href="/datenschutz/">Datenschutzerklärung</a>. Lieber per Mail? <a href="mailto:polished.media@gmx.de" style="text-decoration:underline">polished.media@gmx.de</a></p>
     </form>"""

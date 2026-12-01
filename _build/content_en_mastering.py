@@ -4,11 +4,11 @@ EN_MASTERING = {
  "title": "Psytrance Mastering for Psycore, Hitech & Darkpsy from €79 | Code Chaos",
  "desc": "Genre-specific psytrance mastering for psycore, hitech and darkpsy by an active producer. Single €79, stem €129, EP €349, album €629, unlimited revisions.",
  "faq": [
-   ("How much does psytrance mastering cost?", "Single (stereo mastering) is €79 per track. Stem Pro (stem mastering, up to 6 stems) is €129 per track. The EP package covers up to 5 tracks for €349 (€69.80 per track, €46 less than five singles), the album package up to 10 tracks for €629 (€62.90 per track, €161 less than ten singles). All prices include 19% VAT, an audio audit and unlimited revisions."),
+   ("How much does psytrance mastering cost?", "Single (stereo mastering) is €79 per track. Stem Pro (stem mastering, up to 6 stems) is €129 per track. The EP package covers up to 5 tracks for €349 (€69.80 per track, €46 less than five singles), the album package up to 10 tracks for €629 (€62.90 per track, €161 less than ten singles). All prices include an audio audit and unlimited revisions."),
    ("What is the difference between stereo and stem mastering?", "With stereo mastering you send one finished mixdown. With stem mastering you send up to 6 groups (for example kick, sub, bass, leads, pads, FX), so problems in single frequency ranges can be fixed directly. For dense psycore and hitech mixes, stem mastering usually gives the cleaner, louder result."),
    ("How should I prepare my files?", "Export WAV or AIFF at the project's sample rate, 24 or 32-bit, without a limiter or clipper on the master bus and with peaks around -6 to -3 dBFS. Stems should start at the same position and be exported with all their effects. Add a reference track if you have a sound in mind."),
    ("Do you master genres other than psytrance?", "Yes. The focus is psycore, hitech and darkpsy, but electronic music in general (techno, drum and bass, industrial, experimental) is welcome. Just mention the genre and a reference in your request."),
-   ("How do I pay and receive my master?", "Payment is by bank transfer. Your choice: in advance or by invoice after completion. After your request you get a reply with the details, usually within 24–48 hours. Singles are delivered in 48–72 hours, EPs in 5–7 days, albums in 7–14 days, as 24-bit WAV, 16-bit AIFF and 320 kbps MP3. Revisions are unlimited."),
+   ("How do I pay and receive my master?", "Payment is by bank transfer. You hear the master first and pay once you approve it. After your request you get a reply with the details, usually within 24–48 hours. Singles are delivered in 48–72 hours, EPs in 5–7 days, albums in 7–14 days, as 24-bit WAV, 16-bit AIFF and 320 kbps MP3. Revisions are unlimited."),
    ("Who does the mastering?", "Mastering is done by Code Chaos (Tim Borchert), a hitech, psycore and darkpsy producer from Hamburg with 24+ releases since 2016 and co-founder of the label Abstract Sound Design, The service is called Code Chaos Mastering. Metal and gothic are mastered by Tim Borchert under the name Polished Media (polished.media)."),
  ],
  "body": """<main id="main">
@@ -18,7 +18,7 @@ EN_MASTERING = {
     <span class="eyebrow">Code Chaos Mastering</span>
     <h1>Psytrance mastering for psycore, hitech &amp; darkpsy</h1>
     <div class="rule" aria-hidden="true"><i></i></div>
-    <p class="answer">Genre-specific mastering by an active producer: <strong>single €79</strong>, <strong>stem mastering €129</strong>, <strong>EP up to 5 tracks €349</strong>, <strong>album up to 10 tracks €629</strong>, incl. VAT, audio audit and unlimited revisions. Made for fast, dense psytrance between 150 and 300 BPM, where generic mastering crushes the kick and turns the mix to mud.</p>
+    <p class="answer">Genre-specific mastering by an active producer: <strong>single €79</strong>, <strong>stem mastering €129</strong>, <strong>EP up to 5 tracks €349</strong>, <strong>album up to 10 tracks €629</strong>,, audio audit and unlimited revisions. Made for fast, dense psytrance between 150 and 300 BPM, where generic mastering crushes the kick and turns the mix to mud.</p>
     <div class="btns"><a class="btn btn-blood" href="#request">Request mastering</a><a class="btn btn-ghost" href="#prices">See prices</a></div>
   </div>
 </section>
@@ -59,7 +59,7 @@ EN_MASTERING = {
           <tr><th scope="row"><a class="pick" href="#request" data-pick="EP Mastering, up to 5 tracks (€349)">EP · up to 5 tracks<span aria-hidden="true"> →</span></a></th><td>€349</td><td><s>€395</s></td><td>€46 (~12%)</td><td>€69.80</td></tr>
           <tr><th scope="row"><a class="pick" href="#request" data-pick="Album Mastering, up to 10 tracks (€629)">Album · up to 10 tracks<span aria-hidden="true"> →</span></a></th><td>€629</td><td><s>€790</s></td><td>€161 (~20%)</td><td>€62.90</td></tr>
         </tbody></table></div>
-        <p class="note">Click a package to preselect it in the form. All prices incl. 19% German VAT. Audio audit and unlimited revisions included in every package. Payment by bank transfer, in advance or by invoice after completion. Delivery: single/stem 48–72 h, EP 5–7 days, album 7–14 days (vinyl-ready master on request).</p>
+        <p class="note">Click a package to preselect it in the form. All prices. Audio audit and unlimited revisions included in every package. Payment by bank transfer, once you approve the master. Delivery: single/stem 48–72 h, EP 5–7 days, album 7–14 days (vinyl-ready master on request).</p>
       </div>
       <div>
         <h3>Extras</h3>
@@ -78,7 +78,7 @@ EN_MASTERING = {
     <h2 id="how-t">How it works</h2>
     <ol>
       <li><strong>Send a request</strong> with genre, number of tracks, deadline and a reference track.</li>
-      <li><strong>Get a reply</strong> with details and the upload link, usually within 24–48 hours. Pay by bank transfer, in advance or by invoice after completion, whichever you prefer.</li>
+      <li><strong>Get a reply</strong> with details and the upload link, usually within 24–48 hours. Pay by bank transfer, once you approve the master.</li>
       <li><strong>Upload your files</strong>: WAV or AIFF, 24 or 32-bit, no limiter on the master bus, peaks around -6 to -3 dBFS. Stems aligned to the same start point.</li>
       <li><strong>Receive your master</strong> as 24-bit WAV, 16-bit AIFF and 320 kbps MP3, ready for Bandcamp, SoundCloud, Spotify and labels: singles in 48–72 h, EPs in 5–7 days, albums in 7–14 days.</li>
       <li><strong>Revisions</strong> are unlimited, for every package.</li>
@@ -122,7 +122,7 @@ FORM = """<form class="form" action="https://formspree.io/f/mojkqopj" method="PO
       <div><label for="en-msg">MESSAGE</label><textarea id="en-msg" name="message" rows="4" placeholder="Genre, reference track, deadline…"></textarea></div>
       <input type="text" name="_gotcha" style="display:none" tabindex="-1" autocomplete="off">
       <input type="hidden" name="_subject" value="New mastering request (EN) · Code Chaos">
-      <p class="assure">No obligation: you usually get a reply with all details within 24–48 hours. You only pay once you say yes, upfront or by invoice after delivery.</p>
+      <p class="assure">No obligation: you usually get a reply with all details within 24–48 hours. You only pay once you approve the master; the final files follow payment.</p>
       <div><button class="btn btn-blood" type="submit">Send request</button></div>
       <p class="note">Your data is sent via Formspree and only used to answer your request. Privacy policy (German): <a href="/datenschutz/">Datenschutz</a>. Prefer email? <a href="mailto:polished.media@gmx.de" style="text-decoration:underline">polished.media@gmx.de</a></p>
     </form>"""

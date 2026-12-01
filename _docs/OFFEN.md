@@ -18,7 +18,7 @@ Liegt bewusst in `_docs/` (wird von GitHub Pages nicht veröffentlicht; im Repo-
 - [ ] EN-Sammelseite „Free psytrance plugins (VST3)“: Shardgate und die Demos bündeln, mit Link auf die Kick+Bass Engine. Bei „free psytrance kick bass plugin VST3“ steht /plugins/psy-kick-bass/ nur auf Platz 4 der Linkliste, „free“ fehlt im Title (Grok T18, 14.11.).
 - [x] Doppelter Title DE/EN bei /hitech-psytrance/ behoben (EN: „Hi-Tech Psytrance Explained: BPM, Sound & Guide“).
 - [x] polished.media 9a: Rechtstexte auf /impressum/ /datenschutz/ /agb/ verlagert (Wortlaut 1:1), DE-Formular verlinkt /datenschutz/ (Grok #67).
-- [ ] Rechtstexte beider Seiten zum 01.12.2026 auf Tims Kleingewerbe umstellen (Heart Warrior UG darf dann nicht mehr vorkommen) – braucht Tim: Name und Anschrift des Kleingewerbes.
+- [ ] Rechtstexte beider Seiten zum 01.12.2026 auf Tims Kleingewerbe umstellen ([frühere UG] darf dann nicht mehr vorkommen) – braucht Tim: Name und Anschrift des Kleingewerbes.
 
 ## Aus Grok #88 (Website-Agentur, 18.11.2026)
 - [x] GA4-Conversion-Events (cta_click Gumroad/Mail, form_submit, generate_lead) in js/analytics-consent.js, nur nach Einwilligung (1bf9080, im DOM der Live-Seite getestet). Auswertung BF 26.–30.11. damit möglich.

@@ -159,7 +159,7 @@ var en=(document.documentElement.lang||'').indexOf('en')===0;
 f.addEventListener('submit',function(e){{if(!f.checkValidity())return;e.preventDefault();var b=f.querySelector('[type=submit]');if(b)b.disabled=true;
 fetch(f.action,{{method:'POST',body:new FormData(f),headers:{{'Accept':'application/json'}}}}).then(function(r){{if(!r.ok)throw 0;
 var d=document.createElement('div');d.className='form-ok';d.setAttribute('role','status');d.tabIndex=-1;
-d.innerHTML=en?'<p class="form-ok-t">✓ Request received</p><p>Thanks! You usually get a reply with all details within 24–48 hours. Nothing to pay until you say yes.</p>':'<p class="form-ok-t">✓ Anfrage erhalten</p><p>Danke! Du bekommst meist innerhalb von 24–48 Stunden eine Antwort mit allen Details. Bezahlt wird erst nach deiner Zusage.</p>';
+d.innerHTML=en?'<p class="form-ok-t">✓ Request received</p><p>Thanks! You usually get a reply with all details within 24–48 hours. Nothing to pay until you say yes.</p>':'<p class="form-ok-t">✓ Anfrage erhalten</p><p>Danke! Du bekommst meist innerhalb von 24–48 Stunden eine Antwort mit allen Details. Bezahlt wird erst nach deiner Freigabe.</p>';
 f.parentNode.replaceChild(d,f);d.focus();}}).catch(function(){{if(b)b.disabled=false;f.submit();}});}});}})();
 </script>
 <script src="/js/analytics-consent.js" defer></script>
@@ -294,10 +294,10 @@ def build_en_home():
         {"@type": "Service", "@id": url + "#mastering", "name": "Code Chaos Mastering: mastering for psycore, hitech psytrance and darkpsy",
          "serviceType": "Audio Mastering", "brand": {"@type": "Brand", "name": "Code Chaos Mastering"},
          "description": "Genre-specific audio mastering for psycore, hitech psytrance and darkpsy by an active producer. Single (stereo) €79, Stem Pro €129, "
-                        "EP up to 5 tracks €349, album up to 10 tracks €629, incl. 19% German VAT, audio audit and unlimited revisions.",
+                        "EP up to 5 tracks €349, album up to 10 tracks €629, audio audit and unlimited revisions.",
          "provider": {"@id": PERSON}, "areaServed": "Worldwide", "availableLanguage": ["de", "en"], "url": BASE + "/en/mastering/",
          "offers": [{"@type": "Offer", "name": n, "price": pr, "priceCurrency": "EUR", "url": BASE + "/en/mastering/#request",
-                     "priceSpecification": {"@type": "PriceSpecification", "price": pr, "priceCurrency": "EUR", "valueAddedTaxIncluded": True}}
+                     "priceSpecification": {"@type": "PriceSpecification", "price": pr, "priceCurrency": "EUR"}}
                     for n, pr in [("Single: stereo mastering (1 track)", "79"), ("Stem Pro: stem mastering (1 track, up to 6 stems)", "129"),
                                   ("EP mastering (up to 5 tracks)", "349"), ("Album mastering (up to 10 tracks)", "629"),
                                   ("Cover art", "99"), ("Lyric video", "179"), ("Promo video (60 s)", "299")]]},
@@ -350,7 +350,7 @@ def build_mastering(lang):
          "isPartOf": {"@id": BASE + "/#website"}},
         {"@type": "Service", "@id": url + "#service", "name": sname, "serviceType": "Audio Mastering",
          "description": m["desc"], "brand": {"@type": "Brand", "name": "Code Chaos Mastering"}, "provider": {"@id": PERSON}, "areaServed": "Worldwide", "availableLanguage": ["de", "en"], "url": url,
-         "offers": [{"@type": "Offer", "name": n, "price": p, "priceCurrency": "EUR", "url": url + "#request", "priceSpecification": {"@type": "PriceSpecification", "price": p, "priceCurrency": "EUR", "valueAddedTaxIncluded": True}} for n, p in offers]},
+         "offers": [{"@type": "Offer", "name": n, "price": p, "priceCurrency": "EUR", "url": url + "#request", "priceSpecification": {"@type": "PriceSpecification", "price": p, "priceCurrency": "EUR"}} for n, p in offers]},
         {"@type": "BreadcrumbList", "itemListElement": [
             {"@type": "ListItem", "position": 1, "name": home, "item": BASE + UI[lang]["home_url"]},
             {"@type": "ListItem", "position": 2, "name": "Mastering", "item": url}]},
