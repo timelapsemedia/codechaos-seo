@@ -11,7 +11,7 @@ EN_HOME = {
    ("Can I book Code Chaos for a live show or DJ set?", "No. Today Code Chaos is a studio-only project without bookings. Earlier there were live sets, for example at Abstract Ritual Hamburg (2023) and Lost Signal Festival (2026). You can work with Code Chaos through mastering, cover art and video services."),
    ("What is \"New Psychedelic Death Art\"?", "New Psychedelic Death Art is Code Chaos' own name for the project's sound: hitech, psycore and darkpsy at 180–300 BPM, combined with gothic atmosphere, liquid FM lines, a bassline that never stops rolling and voices that tell stories. Music not made for the daylight, somewhere between a psytrance floor at 4 a.m. and a crypt that smells of candle wax. The first release of this era is the single <a href=\"/en/uhrwerk-aus-blut/\">Uhrwerk aus Blut</a>."),
    ("What genres does Code Chaos produce?", "Hitech psytrance, psycore and darkpsy, mostly between 180 and 300 BPM, plus experimental releases. Read the guides to <a href=\"/en/psycore/\">psycore</a>, <a href=\"/en/hitech-psytrance/\">hitech psytrance</a> and <a href=\"/en/darkpsy/\">darkpsy</a>."),
-   ("How much does mastering cost?", "Single (stereo) €79, Stem Pro €129 per track (up to 6 stems), EP up to 5 tracks €349 (€69.80 per track), album up to 10 tracks €629 (€62.90 per track). All prices incl. 19% VAT, with audio audit and unlimited revisions."),
+   ("How much does mastering cost?", "Single (stereo) €79, Stem Pro €129 per track (up to 6 stems), EP up to 5 tracks €349 (€69.80 per track), album up to 10 tracks €629 (€62.90 per track). All prices with audio audit and unlimited revisions."),
    ("What is Crucible?", "Crucible is a 3-band harmonic saturation plugin (VST3 + standalone for Windows, €19) by Code Chaos Audio. Low, mid and high are saturated separately with hard clip, wavefolder, tube, diode or tape, with per-band drive, mix and gain and up to 8x oversampling."),
  ],
  "body": """<main id="main">
@@ -32,7 +32,7 @@ EN_HOME = {
           <p class="offer-k">Code Chaos Mastering</p>
           <p class="offer-t">Mastering</p>
           <ul class="offer-p"><li>Stereo <b>€79</b></li><li>Stem <b>€129</b></li><li>EP <b>€349</b></li><li>Album <b>€629</b></li></ul>
-          <ul class="offer-chips"><li>Unlimited revisions</li><li>Invoice after completion</li></ul>
+          <ul class="offer-chips"><li>Unlimited revisions</li><li>Pay after approval</li></ul>
           <a class="btn btn-ghost" href="#mastering">Request mastering ↓</a>
         </div>
       </div>
@@ -55,7 +55,7 @@ EN_HOME = {
       <span class="eyebrow">Code Chaos Mastering</span>
       <h2 id="mast-t">Mastering for psycore, hitech &amp; darkpsy</h2>
       <p>Genre-specific mastering by an active producer who knows these genres from the inside: kick behaviour at 150–300 BPM, neurotrance basslines, dense soundscapes. No generic presets, no flat compression.</p>
-      <ul><li>Audio audit before every master</li><li>Unlimited revisions</li><li>24-bit WAV, 16-bit AIFF and 320 kbps MP3, streaming-ready</li><li>Reply usually within 24–48 hours</li><li>Pay by bank transfer, in advance or by invoice after completion</li></ul>
+      <ul><li>Audio audit before every master</li><li>Unlimited revisions</li><li>24-bit WAV, 16-bit AIFF and 320 kbps MP3, streaming-ready</li><li>Reply usually within 24–48 hours</li><li>Pay by bank transfer, once you approve the master</li></ul>
     </div>
     <div>
       <table class="price"><tbody>
@@ -67,7 +67,7 @@ EN_HOME = {
         <tr><td>Extra: lyric video (animated)</td><td>€179</td></tr>
         <tr><td>Extra: promo video (60 s)</td><td>€299</td></tr>
       </tbody></table>
-      <p class="note">All prices incl. 19% German VAT. Audio audit and unlimited revisions included in every package.</p>
+      <p class="note">All prices. Audio audit and unlimited revisions included in every package.</p>
     </div>
   </div>
   <div class="wrap"><div class="btns"><a class="btn btn-blood" href="/en/mastering/#request">Request mastering</a><a class="btn btn-ghost" href="/en/mastering/">How it works &amp; FAQ</a></div></div>
@@ -145,7 +145,7 @@ EN_HOME = {
       <h2 id="cru-t">Crucible: 3-band harmonic saturation</h2>
       <p>Split your signal into low, mid and high and saturate each band on its own: hard clip, tube or tape per band, per-band drive, mix and gain, adjustable crossovers and up to 8x oversampling. VST3 + standalone for Windows 10+. Five saturation types: hard clip, wavefolder, tube, diode, tape.</p>
       <p><strong>Shape. Saturate. Dominate.</strong> Built by an active hitech and psycore producer, for any source.</p>
-      <div class="btns"><a class="btn btn-blood" href="https://shop.codechaos-official.de/l/crucible">Get Crucible · €19</a><a class="btn btn-ghost" href="/en/plugins/crucible/">All features</a></div>
+      <div class="btns"><a class="btn btn-blood" data-dez-href="https://shop.codechaos-official.de/l/crucible" aria-disabled="true" title="Dezember 2026: kein Verkauf über die Website, ab 01.01.2027 wieder · No sales in December 2026, back on 1 Jan 2027">Get Crucible · €19</a><a class="btn btn-ghost" href="/en/plugins/crucible/">All features</a></div>
     </div>
     <a href="/en/plugins/crucible/#listen"><img class="framed" src="/images/crucible-ui-880.webp" srcset="/images/crucible-ui-880.webp 880w, /images/crucible-ui.webp 1760w" sizes="(max-width: 900px) 100vw, 560px" width="880" height="560" loading="lazy" alt="Crucible plugin interface: Low Hard Clip, Mid Tube, High Tape, 4x oversampling"></a><p class="note"><a href="/en/plugins/crucible/#listen">▶ Listen: the same psy loop without and with Crucible</a></p>
   </div>

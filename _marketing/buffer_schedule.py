@@ -133,8 +133,8 @@ def main():
     state = json.load(open(state_path)) if os.path.exists(state_path) else {}
     alle = channels()
     # Gate (08.11.2026): lokal zeigt BUFFER_API_KEY auf das DRUWIDS-Konto – Code-Chaos-Posts dürfen nie auf
-    # Kanäle fremder Marken (DRUWIDS, keinduftbaum, Mitragyna, Heart Warrior).
-    fremd = [c for c in alle if any(m in c["name"].lower() for m in ("druwid", "keinduftbaum", "mitragyna", "heartwarrior", "heart warrior"))]
+    # Kanäle fremder Marken (DRUWIDS, keinduftbaum, Mitragyna, [frühere UG]).
+    fremd = [c for c in alle if any(m in c["name"].lower() for m in ("druwid", "keinduftbaum", "mitragyna", "heartwarrior", "heart\x20warrior"))]
     if fremd:
         print("Buffer: Schlüssel gehört zu einem fremden Markenkonto (" + ", ".join(c["name"] for c in fremd) + ") – nichts eingeplant.")
         return 0

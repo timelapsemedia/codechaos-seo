@@ -382,7 +382,7 @@ Tim (13.11.): „etsy nicht weiter bespielen und nicht als projekt verfolgen, da
 
 ## 2026-11-13 – Arbeitsbereiche eingegrenzt
 
-Tim (13.11.): „druwids, etsy, keinduftbaum, mytragina eh ab ende november nicht mehr meine aufgabe … weil ich bei heart warrior ug raus bin“.
+Tim (13.11.): „druwids, etsy, keinduftbaum, mytragina eh ab ende november nicht mehr meine aufgabe … weil ich bei [frühere UG] raus bin“.
 - SCOUT.md: diese Projekte als „keine Arbeitsfelder mehr“ vermerkt; Selbstverbesserung baut dafür nichts.
 - fremdvideo-analyse: keinduftbaum aus den Marken entfernt.
 - Erinnerung für 30.11.2026, 21:07 (Berlin): die beiden Mitragyna-Routinen abschalten.

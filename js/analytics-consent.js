@@ -119,3 +119,53 @@
     }
   }, true);
 })();
+
+// <pause-dez> Winterpause Dezember 2026 (C:/kunden-kreislauf/hw_ende.py), blendet sich ab 01.01.2027 selbst aus
+(function () {
+  if (new Date() >= new Date('2027-01-01T00:00:00+01:00')) return;
+  var de = document.documentElement.lang !== 'en';
+  function zeig() {
+    // erst nach dem Laden messen: im <head> ist die Breite noch falsch (Test 11.11.: 348 px Abstand statt 47)
+    var schmal = window.innerWidth < 700;
+    var t = de ? (schmal ? 'Dezember Urlaub, Mastering ab Januar 2027. Unverbindliche Warteliste mit Frühbucherpreis, 10 Plätze:' : 'Im Dezember 2026 bin ich im Urlaub, nehme keine Aufträge an und erbringe keine Leistungen (auch keine Audits), bearbeitet wird ab Januar 2027. Bis 31.12. kannst du dich unverbindlich auf die Mastering-Warteliste setzen (10 Plätze) und bekommst im Januar den Frühbucherpreis: Single 63 €, EP 279 €, Album 499 € (regulär ab 01.01.2027: 79 €, 349 €, 629 €; Endpreise, als Kleinunternehmer nach § 19 UStG ohne Umsatzsteuer). Die Vormerkung ist kein Auftrag und kostet nichts, das verbindliche Angebot kommt ab 01.01.2027 per E-Mail. Vormerken:') : (schmal ? 'On holiday in December, mastering from January 2027. Waitlist with early-bird price, no obligation, 10 slots:' : "I'm on holiday in December 2026, not taking on projects and not providing any services (no audits either); work resumes in January 2027. Until 31 December you can join the mastering waitlist with no obligation (10 slots) and get the early-bird price in January: single €63, EP €279, album €499 (regular from 1 January 2027: €79, €349, €629; final prices, no VAT under the German small-business rule, § 19 UStG). Joining is not an order and costs nothing; the binding offer follows by email from 1 January 2027. Join:");
+    var b = document.createElement('div');
+    b.className = 'pause-dez';
+    b.setAttribute('role', 'status');
+    b.style.cssText = 'background:#b0161e;color:#ece4d6;font:600 13px/1.45 system-ui,sans-serif;padding:10px 16px;text-align:center;position:fixed;left:0;right:0;bottom:0;z-index:900;box-shadow:0 -4px 16px rgba(0,0,0,.35)';
+    b.appendChild(document.createTextNode(t + ' '));
+    var a = document.createElement('a');
+    a.href = '/warteliste/';
+    a.textContent = de ? 'Warteliste „Rabatt Januar“ →' : 'January discount waitlist →';
+    a.style.cssText = 'color:#ece4d6;text-decoration:underline;font-weight:800';
+    b.appendChild(a);
+    document.body.appendChild(b);
+    var abstand = function () { document.body.style.paddingBottom = (b.offsetHeight + 8) + 'px'; };
+    abstand();
+    window.addEventListener('resize', abstand);
+    // Mastering-Seite: Satz über Preisen und Anfrageformular, Ankündigung statt Angebot (Tim 24.11.: „löse restrisiko auch“)
+    document.querySelectorAll('#prices h2, #request form').forEach(function (el) {
+      var h = document.createElement('p');
+      h.className = 'pause-dez-hinweis';
+      h.setAttribute('role', 'note');
+      h.textContent = el.tagName === 'FORM' ? (de ? 'Im Dezember 2026 nur Vormerkung: Deine Nachricht setzt dich kostenlos und unverbindlich auf die Interessentenliste. Audits, Mastering, Annahme von Dateien und Angebote gibt es erst ab 01.01.2027, dann melde ich mich per E-Mail. Ein Vertrag kommt erst zustande, wenn du mein Angebot annimmst.' : "December 2026 is waitlist only: your message puts you on the interest list, free and without obligation. Audits, mastering, file transfers and offers start on 1 January 2027, when I'll get back to you by email. A contract only comes about once you accept my offer.") : (de ? 'Preise ab 01.01.2027. Im Dezember 2026 nehme ich keine Aufträge an und erbringe keine Leistungen, auch keine Audits. Die Preise gelten für Aufträge ab 01.01.2027.' : "Prices from 1 January 2027. In December 2026 I'm not taking on projects or providing any services, audits included. These prices apply to orders from 1 January 2027.");
+      h.style.cssText = 'border-left:3px solid #b0161e;background:rgba(176,22,30,.14);padding:10px 14px;margin:0 0 18px;font:500 14px/1.5 system-ui,sans-serif;color:inherit;max-width:100%';
+      el.parentNode.insertBefore(h, el.tagName === 'H2' ? el.nextSibling : el);
+    });
+    document.querySelectorAll('input[name="files"], input[name="track_link"]').forEach(function (f) {
+      f.disabled = true; f.required = false;
+      var w = f.closest('.field, .form-group, .form-row, .row, label') || f.parentElement;
+      if (w && !w.querySelector('textarea, select, input[type="email"]')) w.style.display = 'none'; else f.style.display = 'none';  // [hidden] verliert gegen .form-group{display}
+    });
+    // kein Kaufknopf im Dezember (Kriterium 5, § 14 GewO): Gumroad ist laut Roadmap vom 30.11. bis 01.01. unveröffentlicht,
+    // die Links würden sonst ins Leere führen. Partner-Anmeldung (/affiliates) bleibt.
+    document.querySelectorAll('a[data-dez-href], a[href*="shop.codechaos-official.de/l/"], a[href*="gumroad.com/l/"]').forEach(function (k) {
+      if (k.hasAttribute('href')) { k.setAttribute('data-dez-href', k.getAttribute('href')); k.removeAttribute('href'); }
+      k.setAttribute('aria-disabled', 'true');
+      k.title = de ? 'Im Dezember 2026 kein Verkauf. Wieder erhältlich ab 01.01.2027.' : 'No sales in December 2026. Available again from 1 January 2027.';
+      k.appendChild(document.createTextNode(de ? ' · ab 01.01.2027' : ' · from 1 Jan 2027'));
+      k.style.opacity = '.6'; k.style.cursor = 'not-allowed'; k.style.pointerEvents = 'none';
+    });
+  }
+  if (document.readyState === 'complete') zeig(); else window.addEventListener('load', zeig);
+})();
+// </pause-dez>
