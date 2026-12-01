@@ -967,7 +967,7 @@ def build_plugins_index():
     <div class="btns"><a class="btn btn-blood" href="#g-psy">Psytrance-Plugins &amp; Preise ↓</a><a class="btn btn-ghost" href="#g-metal">Black Metal Suite ↓</a></div>
   </div>
 </section>
-{groups}<section aria-labelledby="cmp-t">
+{groups}{gumroad_reviews.render_alle("de", url_fn=lambda sl: next((plugin_url(p) for p in LIVE if p["slug"] == sl), None))}<section aria-labelledby="cmp-t">
   <div class="wrap narrow">
     <h2 id="cmp-t">Formate und Systeme im Vergleich</h2>
     <div class="table-scroll"><table class="cmp"><thead><tr><th>Plugin</th><th>Typ</th><th>Preis</th><th>Windows 10/11</th><th>macOS</th></tr></thead><tbody>{rows}</tbody></table></div>
@@ -1074,7 +1074,7 @@ def build_plugins_index_en():
     <div class="btns"><a class="btn btn-blood" href="#g-psy">Psy plugins &amp; prices ↓</a><a class="btn btn-ghost" href="#g-metal">Black Metal Suite ↓</a></div>
   </div>
 </section>
-{groups}<section aria-labelledby="cmp-t">
+{groups}{gumroad_reviews.render_alle("en", url_fn=lambda sl: next((en_url(p) for p in LIVE if p["slug"] == sl), None))}<section aria-labelledby="cmp-t">
   <div class="wrap narrow">
     <h2 id="cmp-t">Formats and systems compared</h2>
     <div class="table-scroll"><table class="cmp"><thead><tr><th>Plugin</th><th>Type</th><th>Price</th><th>Windows 10/11</th><th>macOS</th></tr></thead><tbody>{rows}</tbody></table></div>
