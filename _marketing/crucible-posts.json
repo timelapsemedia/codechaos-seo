@@ -152,7 +152,7 @@
  },
  {
   "id": "store-19-shardstep-launch",
-  "date": "2026-12-01",
+  "date": "2027-01-08",
   "image": "https://codechaos-official.de/images/social/shardstep.jpg",
   "video": "https://codechaos-official.de/images/social/shardstep-reel.mp4",
   "video_title": "Shardstep: tempo-synced stutter and glitch for 200+ BPM | Code Chaos Audio",
@@ -161,7 +161,7 @@
  },
  {
   "id": "store-21-shardstep-fills",
-  "date": "2026-12-06",
+  "date": "2027-01-15",
   "image": "https://codechaos-official.de/images/social/shardstep.jpg",
   "caption": "Fills on bar 4, and you don't have to cut a single one by hand.\n\nIn Shardstep you set \"Play\" to \"Bar 4 of 4\". That's it. The pattern then only runs in the last bar of every group of four, the three bars before it stay untouched. Want movement? With Repeat Pitch your repeats dive down by up to 24 semitones or rise by up to 12.\n\nWhen you stop the transport, Shardstep stays still and your audio passes through unchanged.\n\nFree demo, link in bio\n\nFills auf Takt 4, ohne jeden Fill einzeln zu schneiden: In Shardstep \"Play\" auf \"Bar 4 of 4\" stellen, dann läuft das Pattern nur im letzten Takt jeder Vierergruppe. Mit Repeat Pitch tauchen die Repeats bis zu 24 Halbtöne ab oder steigen bis zu 12. Kostenlose Demo, Link in Bio\n\n#hitechpsy #psycoreproducer #beatrepeat #tapestop",
   "short": "Fills only on bar 4: Shardstep can play its glitch pattern only in the last bar of 2, 4 or 8, with a pitch dive on the repeats. Free demo: https://shop.codechaos-official.de/l/shardstep"
@@ -279,7 +279,7 @@
  },
  {
   "id": "store-30-kick-bass-engine-launch",
-  "date": "2026-12-14",
+  "date": "2027-01-05",
   "image": "https://codechaos-official.de/images/social/psy-kick-bass.jpg",
   "video": "https://codechaos-official.de/images/social/psy-kick-bass-reel.mp4",
   "video_title": "Kick+Bass Engine: rolling psytrance kick and bass in one VST3 | Code Chaos Audio",
@@ -288,7 +288,7 @@
  },
  {
   "id": "store-31-kick-bass-engine-overlap",
-  "date": "2026-12-19",
+  "date": "2027-01-12",
   "image": "https://codechaos-official.de/images/social/psy-kick-bass-overlap.jpg",
   "caption": "Kick and bass overlapping? With a rolling bass that's almost always the kick tail. 📏\n\nWe measured it: at 145 BPM in a KBBB pattern, a fixed 330 ms kick rings 226 ms into the first bass note (kick solo, threshold -60 dBFS). With the automatic kick end of the Kick+Bass Engine it's 0 ms, at 145, 175, 200 and 250 BPM.\n\nDon't want another plugin? Here's the tip anyway: shorten the kick so it ends before the first bass 16th, and tune kick and bass to the same root note.\n\n€24, free demo, link in bio\n\nKick und Bass überlappen? Beim Rolling Bass ist es fast immer die Kick-Fahne. Gemessen bei 145 BPM (KBBB): Ein fester 330-ms-Kick klingt 226 ms in die erste Bassnote hinein, mit dem automatischen Kick-Ende der Kick+Bass Engine sind es 0 ms (145, 175, 200 und 250 BPM). Tipp ohne Plugin: Kick vor der ersten Basssechzehntel enden lassen, Kick und Bass auf denselben Grundton stimmen. 24 €, kostenlose Demo, Link in Bio\n\n#psytrance #hitech #kickandbass #mixingtips",
   "short": "Kick tail after the first bass note: 226 ms with a fixed kick, 0 ms with auto kick end (145 BPM, measured). Kick+Bass Engine, €24, free demo: https://shop.codechaos-official.de/l/psy-kick-bass-demo"
@@ -430,5 +430,19 @@
    "Horrorstory",
    "Code Chaos"
   ]
+ },
+ {
+  "id": "rot-05-shardgate-autogain",
+  "date": "2026-12-19",
+  "image": "https://codechaos-official.de/images/social/rot-shardgate-autogain.jpg",
+  "caption": "Your gated pad sounds worse? It might just be quieter.\n\nA trance gate cuts away part of the signal, so the gated version plays back lower than the dry one. Our ears hear quieter as weaker, and you end up judging the level instead of the pattern.\n\nHow to check it in Shardgate:\n1. Leave Auto Gain on (it is on by default).\n2. It brings the gated sound back to the average level of the dry sound, up to +6 dB.\n3. Now flip between patterns and compare the groove, not the loudness.\n4. Peaks rise with the make-up gain, so leave some headroom on the channel.\n\nShardgate is a free VST3 trance gate with kick duck. Link in Bio.\n\nKlingt dein gegateter Pad schlechter? Vielleicht ist er nur leiser. Auto Gain in Shardgate gleicht den Pegel ans trockene Signal an (bis +6 dB), dann vergleichst du das Pattern statt der Lautstärke. Headroom lassen, die Peaks steigen mit.\n\n#psytrance #hitech #trancegate #mixingtips #producer",
+  "short": "Gated pad sounds weaker? It is often just quieter. Shardgate's Auto Gain brings the gated sound back to the dry level (up to +6 dB), so you judge the pattern, not the volume."
+ },
+ {
+  "id": "rot-06-scope-sum-peak",
+  "date": "2026-12-22",
+  "image": "https://codechaos-official.de/images/social/rot-scope-headroom.jpg",
+  "caption": "Kick fine, bass fine, master clipping? Check the sum.\n\nKick and bass can each peak well below 0 dBFS and still clip together. Where the kick tail and the bass overlap in phase, the two waves add up, and that sum is what hits your bus.\n\nHow to see it with Kick/Bass Scope:\n1. Put the scope on the bass and feed the kick into its sidechain (or use Single input: kick hard left, bass hard right on one bus).\n2. Switch the sum curve on.\n3. Set the clip line to your target, for example the preset Club Headroom -6 dBFS.\n4. Read the SUM peak, not the single tracks. If it crosses the line, shorten the kick tail or move the bass off the kick.\n\nKick/Bass Scope is a free VST3, audio passes through untouched. Link in Bio.\n\nKick ok, Bass ok, Master clippt? Die Summe prüfen: Summenkurve an, Clip-Linie auf dein Ziel, den SUM-Peak lesen statt der Einzelspuren. Überschreitet er die Linie, Kick-Fahne kürzen oder Bass vom Kick wegschieben.\n\n#psytrance #hitech #psycore #mixingtips #kickbass",
+  "short": "Kick and bass can each peak fine and still clip together. Kick/Bass Scope shows the sum peak against your clip line, free VST3, audio untouched."
  }
 ]
