@@ -284,6 +284,55 @@ def render(slug, lang="de", daten=None):
 """
 
 
+T_ALLE = {
+    "de": dict(h="Was Käufer sagen: alle Bewertungen auf Gumroad", on="zu",
+               intro=("Alle öffentlichen Gumroad-Bewertungen unserer Plugins an einer Stelle, nicht nur die guten, "
+                      "neueste zuerst und unverändert. Ob die Bewertenden das Plugin tatsächlich genutzt haben, prüfen wir nicht selbst.")),
+    "en": dict(h="What buyers say: all reviews on Gumroad", on="on",
+               intro=("Every public Gumroad review of our plugins in one place, not just the good ones, newest first and unchanged. "
+                      "We do not check ourselves whether reviewers actually used the plugin.")),
+}
+
+
+def render_alle(lang="de", daten=None, url_fn=None):
+    """Sammel-Section aller Bewertungen über alle Plugins (Plugin-Übersicht, Tim 01.12.2026) oder ""."""
+    daten = daten if daten is not None else laden()
+    t, ta = T[lang], T_ALLE[lang]
+    alle = [(s, b) for s, v in daten.get("seiten", {}).items() for b in v.get("bewertungen", [])]
+    if not alle:
+        return ""
+    alle.sort(key=lambda x: x[1].get("datum", ""), reverse=True)
+    n = len(alle)
+    schnitt = sum(b["sterne"] for _, b in alle) / n
+    karten = []
+    for s, b in alle:
+        if not b["text"]:
+            continue
+        gl, al = _sterne(b["sterne"], lang)
+        sl = _sprache(b["text"])
+        lang_attr = f' lang="{sl}"' if sl and sl != lang else ""
+        name = _esc(_kuerzen(b["name"], MAX_NAME)) or ("Anonym" if lang == "de" else "Anonymous")
+        ziel = url_fn(s) if url_fn else None
+        zu = f' · {ta["on"]} <a href="{ziel}">{_esc(slug_name(s))}</a>' if ziel else f' · {ta["on"]} {_esc(slug_name(s))}'
+        karten.append(f'<blockquote class="rev"{lang_attr}><p>{_esc(_kuerzen(b["text"], MAX_TEXT))}</p>'
+                      f'<footer><span class="rev-stars" role="img" aria-label="{al}">{gl}</span> {name}, {_datum(b["datum"], lang)}{zu}</footer></blockquote>')
+    sichtbar = "".join(karten[:SICHTBAR])
+    rest = ""
+    if len(karten) > SICHTBAR:
+        rest = f'<details class="rev-more"><summary>{t["more"].format(n=len(karten) - SICHTBAR)}</summary>{"".join(karten[SICHTBAR:])}</details>'
+    avg = t["avg"].format(a=_zahl(schnitt, lang), n=n, b=t["rev"] if n == 1 else t["revs"])
+    stand = f" · {t['stand']} {_datum(daten.get('stand', ''), lang)}" if daten.get("stand") else ""
+    return f"""<section class="alt" aria-labelledby="bew-alle-t">
+  <div class="wrap narrow prose">
+    <h2 id="bew-alle-t">{ta["h"]}</h2>
+    <p class="rev-sum"><strong>{avg}</strong>{stand}</p>
+    <p>{ta["intro"]}</p>
+    {sichtbar}{rest}
+  </div>
+</section>
+"""
+
+
 _NAMEN = {}
 
 
