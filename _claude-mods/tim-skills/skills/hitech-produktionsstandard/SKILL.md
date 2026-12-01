@@ -51,6 +51,7 @@ Gilt für jede neue Lead-, Sequenz- oder Themenstimme. Ziel: kein Standardpreset
 ## 5. Vor jeder Ausgabe an Tim (Sperre)
 1. Jede Verbesserungsidee sofort in `OFFEN.md` des Tracks. Ausgabe nur, wenn dort kein „- [ ]“ mehr steht.
 2. `python C:/hitech-lab/album12/abgabe_gate.py <premaster.wav> <bpm> <takt0:takt1> …` muss grün sein (Exit 0). Rot heißt weiterarbeiten, nicht ausgeben.
+2a. Markov/Attention-Gate (seit 01.12.2026, Methode nach Bader/comsar): `python C:/hitech-lab/tools/markov_gate.py <premaster.wav>` misst Klangfarben-Zustandswechsel, Entropierate, Unsicherheit, Verweildauer, Loop-Ähnlichkeit und Attention-Fernbezug gegen den Hitech-Maßstab (BionicForm ×3, `knowledge/markov_massstab.json`). Exit 1 → jedes rote Maß als „- [ ]“ in `OFFEN.md`, dann gezielt nachbessern: mehr Timbre-Wechsel je Takt, Loops bei jedem Durchlauf verwandeln statt kopieren, Material aus früheren Abschnitten zurückholen. Danach erneut messen und per A/B gegenhören. Hintergrund und Zahlen: `C:/hitech-lab/knowledge/markov_attention.md`. Das Gate ist ein Messfenster, kein Hörurteil: Fällt eine Korrektur im Gefallen-Gate oder in Tims A/B durch, gilt das Ohr, der Befund kommt in die Wissensdatei.
 3. Gibt es einen Release-Bau (`release_t0x.py`), dann nur bei Grün.
 4. Im Bericht jede Pflichtprüfung mit Befehl und Ergebnis nennen. Übersprungenes ausdrücklich nennen und in `OFFEN.md` eintragen.
 5. Zwischenstände nur als kurzer Text, nie als Mediendatei oder „Version“.
