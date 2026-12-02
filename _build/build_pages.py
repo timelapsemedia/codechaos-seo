@@ -142,7 +142,7 @@ def footer(lang):
   <div class="wrap">
     <div class="cols">
       <div><img src="/images/brand/codechaos-logo-bone-240.webp" width="120" height="70" loading="lazy" alt="Code Chaos Logo" style="height:70px;width:auto;margin-bottom:10px"><p>{esc(u['foot'])}</p></div>
-      <div><h2>{u['genres']}</h2><ul>{genre_links}<li><a href="{'/plugins/crucible/' if lang == 'de' else '/en/plugins/crucible/'}">Crucible Plugin</a></li>{'<li><a href="/plugins/">Alle Plugins</a></li>' if lang == "de" else ""}<li><a href="{pre}/partner/">{'Partnerprogramm (30 %)' if lang == 'de' else 'Partner program (30 %)'}</a></li></ul></div>
+      <div><h2>{u['genres']}</h2><ul>{genre_links}<li><a href="{'/plugins/crucible/' if lang == 'de' else '/en/plugins/crucible/'}">Crucible Plugin</a></li>{'<li><a href="/plugins/">Alle Plugins</a></li>' if lang == "de" else '<li><a href="/en/plugins/gravesaw/">Gravesaw Amp Sim</a></li><li><a href="/en/plugins/">All plugins</a></li>'}<li><a href="{pre}/partner/">{'Partnerprogramm (30 %)' if lang == 'de' else 'Partner program (30 %)'}</a></li></ul></div>
       <div><h2>{u['follow']}</h2><ul>{social}</ul></div>
       <div><h2>{u['legal']}</h2><ul><li><a href="/impressum/">{u['imprint']}</a></li><li><a href="/datenschutz/">{u['privacy']}</a></li><li><a href="#cookies" class="cookie-settings-link">{'Cookie-Einstellungen' if lang == 'de' else 'Cookie settings'}</a></li><li><a href="{'/en/' if lang == 'de' else '/'}" hreflang="{'en' if lang == 'de' else 'de'}">{'English version' if lang == 'de' else 'Deutsche Version'}</a></li></ul></div>
     </div>
