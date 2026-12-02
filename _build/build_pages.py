@@ -215,6 +215,9 @@ def build_genre(g, lang):
     other_cards = "".join(
         f'<div class="card"><div class="bpm">{o[lang]["bpm"]}</div><h3>{esc(o[lang]["nav"])}</h3><p>{o[lang]["teaser"]}</p>'
         f'<a class="more" href="{pre}/{o["slug"]}/">{u["more"]} →</a></div>' for o in others)
+    # CTA oben, nur wo der Inhalt "cta_top" setzt (Grok #130); ohne Preis (Angebots-Sperre)
+    cta_top = (f'<p><a href="{u["mastering_url"]}">{c["cta_top"]}</a></p>\n    '
+               if c.get("cta_top") else "")
     body = f"""<main id="main">
 <div class="wrap crumbs"><nav aria-label="Breadcrumb"><ol><li><a href="{u['home_url']}">{u['home']}</a></li><li aria-current="page">{esc(c['nav'])}</li></ol></nav></div>
 <section class="s-hero">
@@ -222,7 +225,7 @@ def build_genre(g, lang):
     <span class="eyebrow">{c['eyebrow']}</span>
     <h1>{c['h1']}</h1>
     <div class="rule" aria-hidden="true"><i></i></div>
-    <p class="answer">{c['answer']}</p>
+    {cta_top}<p class="answer">{c['answer']}</p>
   </div>
 </section>
 <section class="alt" aria-labelledby="specs-t">
