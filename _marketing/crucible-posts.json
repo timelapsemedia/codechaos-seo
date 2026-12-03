@@ -444,5 +444,25 @@
   "image": "https://codechaos-official.de/images/social/rot-scope-headroom.jpg",
   "caption": "Kick fine, bass fine, master clipping? Check the sum.\n\nKick and bass can each peak well below 0 dBFS and still clip together. Where the kick tail and the bass overlap in phase, the two waves add up, and that sum is what hits your bus.\n\nHow to see it with Kick/Bass Scope:\n1. Put the scope on the bass and feed the kick into its sidechain (or use Single input: kick hard left, bass hard right on one bus).\n2. Switch the sum curve on.\n3. Set the clip line to your target, for example the preset Club Headroom -6 dBFS.\n4. Read the SUM peak, not the single tracks. If it crosses the line, shorten the kick tail or move the bass off the kick.\n\nKick/Bass Scope is a free VST3, audio passes through untouched. Link in Bio.\n\nKick ok, Bass ok, Master clippt? Die Summe prüfen: Summenkurve an, Clip-Linie auf dein Ziel, den SUM-Peak lesen statt der Einzelspuren. Überschreitet er die Linie, Kick-Fahne kürzen oder Bass vom Kick wegschieben.\n\n#psytrance #hitech #psycore #mixingtips #kickbass",
   "short": "Kick and bass can each peak fine and still clip together. Kick/Bass Scope shows the sum peak against your clip line, free VST3, audio untouched."
+ },
+ {
+  "id": "last-rave-teil-04",
+  "date": "2026-12-05",
+  "image": "https://codechaos-official.de/images/social/last-rave-teil-04.jpg",
+  "video": "https://codechaos-official.de/images/social/last-rave-teil-04.mp4",
+  "video_title": "LAST RAVE – Part 4: Underground",
+  "caption": "Anything over 120 BPM is banned. Even underground. Behind a rusted door below the harbour, a hundred people are dancing. 🔥\nThe sounds from LAST RAVE: link in bio.\n\nÜber 120 BPM ist verboten. Auch unter der Erde. Hinter einer rostigen Tür unter dem Hafen tanzen hundert Menschen.\nDie Sounds aus LAST RAVE: Link in Bio.\n\n⚠️ Contains flashing lights / Enthält Lichtblitze.\nImage created with AI / Bild mit KI erstellt.\n\n#hitech #psycore #lastrave",
+  "lang": "en",
+  "short": "Anything over 120 BPM is banned. Even underground. Behind a rusted door below the harbour, a hundred people are dancing. 🔥",
+  "reel": true,
+  "ki": true,
+  "youtube_description": "Anything over 120 BPM is banned. Even underground. Behind a rusted door below the harbour, a hundred people are dancing. 🔥\nThe sounds from LAST RAVE: link in bio.\n\nÜber 120 BPM ist verboten. Auch unter der Erde. Hinter einer rostigen Tür unter dem Hafen tanzen hundert Menschen.\nDie Sounds aus LAST RAVE: Link in Bio.\n\n⚠️ Contains flashing lights / Enthält Lichtblitze.\nImage created with AI / Bild mit KI erstellt.",
+  "youtube_tags": [
+   "LAST RAVE",
+   "Hitech",
+   "Psytrance",
+   "Horrorstory",
+   "Code Chaos"
+  ]
  }
 ]
