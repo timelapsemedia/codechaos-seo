@@ -464,5 +464,19 @@
    "Horrorstory",
    "Code Chaos"
   ]
+ },
+ {
+  "id": "rot-07-psycore-kick-layers",
+  "date": "2026-12-25",
+  "image": "https://codechaos-official.de/images/social/rot-psycore-kick-layers.jpg",
+  "caption": "One kick sample doing everything? Split it into three jobs.\n\nA psy kick has to click through the lead, punch in the mids and sit under the bass in the same key. One sample rarely does all three well, so the Psycore Production Template builds the kick from three layers.\n\nHow it's set up in lesson 1 of \"Dissect Me\":\n1. Three tracks play the same 4/4 notes: CLICK, BODY and SUB.\n2. CLICK and BODY are the same kick sample, split by the last EQ on each track: click above 1.8 kHz, body from 110 Hz to 1.8 kHz.\n3. SUB is a plain sine below 110 Hz, tuned to F (MIDI 41), the key of the bass.\n4. Solo one layer at a time and fix only that layer: too much click, too little punch, sub off-key.\n\nSave it for your next kick.\n\nEine Kick, drei Aufgaben: CLICK und BODY aus demselben Sample, per letztem EQ getrennt (über 1,8 kHz / 110 Hz bis 1,8 kHz), SUB als Sinus unter 110 Hz auf F, der Tonart des Basses. Jede Schicht einzeln solo hören und nur dort korrigieren.\n\n#psytrance #psycore #hitech #kickdrum #abletonlive",
+  "short": "Psy kick from three layers: click above 1.8 kHz, body 110 Hz to 1.8 kHz, sub sine below 110 Hz tuned to the bass key. Lesson 1 of Dissect Me in our Psycore template."
+ },
+ {
+  "id": "rot-08-industrial-talking",
+  "date": "2026-12-28",
+  "image": "https://codechaos-official.de/images/social/rot-industrial-talking.jpg",
+  "caption": "How do you make an FM bass talk? Move the vowel, not the cutoff.\n\nA normal filter sweep sounds like wah. A formant filter shapes vowels, and when something moves the vowel, the sound starts to speak. Here is how Valve Speech from Hitech FM Industrial (Vital) is built:\n1. 2-op FM at ratio 2:1, depth 44 %, with a short FM burst on the attack (107 ms).\n2. Formant filter instead of a low-pass: X 0.29, Y 0.40, resonance 88 %.\n3. LFO 1 at 3.04 Hz on formant X (the vowel), amount 47 %.\n4. Mod wheel on formant Y, 19 %, to push the mouth open while you play.\n5. Soft clip 11 dB at 79 % wet to glue it.\n\nTip: sync the LFO to 1/8 or 1/16 at your tempo and the bass talks in time.\n\nFM-Bass zum Sprechen bringen: Formant-Filter statt Tiefpass, LFO auf den Vokal (X), Mod Wheel auf Y. Alle Werte stammen aus dem echten Preset Valve Speech.\n\n#hitech #psycore #vital #fmsynthesis #sounddesign",
+  "short": "Make an FM bass talk: formant filter instead of a low-pass, LFO on the vowel, mod wheel on Y. Real values from Valve Speech in Hitech FM Industrial for Vital."
  }
 ]
