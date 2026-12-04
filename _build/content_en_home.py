@@ -4,9 +4,9 @@ _PRESAVE = "https://distrokid.com/hyperfollow/codechaos/uhrwerk-aus-blut-2"
 
 EN_HOME = {
  "title": "Code Chaos · Plugins · Psycore & Hitech Mastering from €79",
- "desc": "Plugins by Code Chaos Audio on Gumroad and mastering for psytrance, hitech & psycore from €79. New: Wiedergänger Vol. I (4 Dec 2026) and Uhrwerk aus Blut.",
+ "desc": "Plugins by Code Chaos Audio on Gumroad and mastering for psytrance, hitech & psycore from €79. New: Wiedergänger Vol. I (free download) and Uhrwerk aus Blut.",
  "faq": [
-   ("Is \"Uhrwerk aus Blut\" out yet?", "Yes. The single \"Uhrwerk aus Blut\" (Clockwork of Blood) was released on 30 October 2026 on Abstract Sound Design: <a href=\"" + _PRESAVE + "\">listen now</a>. The next release is Wiedergänger Vol. I · Was nicht ruhen will on 4 December 2026."),
+   ("Is \"Uhrwerk aus Blut\" out yet?", "Yes. The single \"Uhrwerk aus Blut\" (Clockwork of Blood) was released on 30 October 2026 on Abstract Sound Design: <a href=\"" + _PRESAVE + "\">listen now</a>. Since 4 December 2026 the remix release Wiedergänger Vol. I · Was nicht ruhen will is out as a free download on Bandcamp."),
    ("Who is behind Code Chaos?", "Code Chaos is the studio project of Tim Borchert, a producer from Hamburg, Germany, active since 2016. He co-founded the label Abstract Sound Design in 2021, offers mastering for psytrance, hitech and psycore as Code Chaos Mastering and develops audio plugins as Code Chaos Audio, starting with <a href=\"/en/plugins/crucible/\">Crucible</a>."),
    ("Can I book Code Chaos for a live show or DJ set?", "No. Today Code Chaos is a studio-only project without bookings. Earlier there were live sets, for example at Abstract Ritual Hamburg (2023) and Lost Signal Festival (2026). You can work with Code Chaos through mastering, cover art and video services."),
    ("What is \"New Psychedelic Death Art\"?", "New Psychedelic Death Art is Code Chaos' own name for the project's sound: hitech, psycore and darkpsy at 180–300 BPM, combined with gothic atmosphere, liquid FM lines, a bassline that never stops rolling and voices that tell stories. Music not made for the daylight, somewhere between a psytrance floor at 4 a.m. and a crypt that smells of candle wax. The first release of this era is the single <a href=\"/en/uhrwerk-aus-blut/\">Uhrwerk aus Blut</a>."),
@@ -37,9 +37,9 @@ EN_HOME = {
         </div>
       </div>
       <div class="hero-rel" id="new">
-        <p class="hero-rel-k">Announcement · <time datetime="2026-12-04">4 Dec 2026</time></p>
+        <p class="hero-rel-k">Out now · <time datetime="2026-12-04">4 Dec 2026</time></p>
         <p class="hero-rel-t"><a href="/en/wiedergaenger-vol-1/">Wiedergänger Vol. I · Was nicht ruhen will</a></p>
-        <p class="hero-rel-d">Remix release, five tracks: Error 666, Antichrist, The Human Paradox, Abstrakte Musik, Rotten Soil · <a href="/#newsletter">link first via newsletter</a></p>
+        <p class="hero-rel-d">Remix release, five tracks: Error 666, Antichrist, The Human Paradox, Abstrakte Musik, Rotten Soil · <a href="https://codechaos.bandcamp.com/album/wiederg-nger-vol-i-was-nicht-ruhen-will-ep" target="_blank" rel="noopener noreferrer">Free on Bandcamp ↗</a></p>
         <p class="hero-rel-k hero-rel-k2">Out now · <time datetime="2026-10-30">30 Oct 2026</time> · Abstract Sound Design</p>
         <p class="hero-rel-t"><a href="/en/uhrwerk-aus-blut/">Uhrwerk aus Blut</a></p>
         <p class="hero-rel-d"><a href=\"""" + _PRESAVE + """\" target="_blank" rel="noopener noreferrer">Listen now ↗</a> · Artwork created with AI.</p>

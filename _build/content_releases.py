@@ -6,6 +6,8 @@
 
 STREAM = "https://distrokid.com/hyperfollow/codechaos/uhrwerk-aus-blut-2"
 WG_TRACKS = ["Error 666", "Antichrist", "The Human Paradox", "Abstrakte Musik", "Rotten Soil"]
+# Seit 04.12.2026 live (Bandcamp, Mindestpreis 0 €, geprüft 04.12. 11:40): Out-now statt Ankündigung (Grok #142 Punkt 2).
+WG_BC = "https://codechaos.bandcamp.com/album/wiederg-nger-vol-i-was-nicht-ruhen-will-ep"
 
 _SZENEN = [  # (Nummer DE, Nummer EN, Titel DE, Titel EN, Zitat DE, Übersetzung EN)
     ("Prolog", "Prologue", "Sechzig Schläge", "Sixty beats",
@@ -59,7 +61,7 @@ RELEASE_PAGES = {
    "faq": [
      ("Wann ist „Uhrwerk aus Blut“ erschienen?", "Am 30. Oktober 2026 auf Abstract Sound Design. Die Single ist auf allen großen Streaming-Plattformen zu hören: <a href=\"" + STREAM + "\">jetzt streamen</a>."),
      ("Worum geht es in „Uhrwerk aus Blut“?", "Um ein Herz, das zu schnell schlägt, und ein Uhrwerk, das blutet. Die Geschichte ist in fünf Szenen erzählt: Prolog, Die Uhr, Der Spiegel, Das Blut und Rückkehr."),
-     ("Was kommt nach „Uhrwerk aus Blut“?", "Das nächste Release ist <a href=\"/wiedergaenger-vol-1/\">Wiedergänger Vol. I · Was nicht ruhen will</a>, ein Remix-Release mit fünf Tracks, am 4. Dezember 2026."),
+     ("Was kam nach „Uhrwerk aus Blut“?", "Am 4. Dezember 2026 erschien <a href=\"/wiedergaenger-vol-1/\">Wiedergänger Vol. I · Was nicht ruhen will</a>, ein Remix-Release mit fünf Tracks, als kostenloser Download auf Bandcamp."),
    ],
    "body": """<main id="main">
 <div class="wrap crumbs"><nav aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/releases/">Releases</a></li><li aria-current="page">Uhrwerk aus Blut</li></ol></nav></div>
@@ -71,7 +73,7 @@ RELEASE_PAGES = {
       <div class="rule rule-left" aria-hidden="true"><i></i></div>
       <p class="lead">Ein Herz, das zu schnell schlägt. Ein Uhrwerk, das blutet.</p>
       <p class="answer">„Uhrwerk aus Blut“ ist die Single von Code Chaos, erschienen am <time datetime="2026-10-30">30. Oktober 2026</time> auf Abstract Sound Design und auf allen großen Streaming-Plattformen zu hören. Sie ist das erste Werk der Ära, die Code Chaos <strong>New Psychedelic Death Art</strong> nennt: dunkler, erzählend, mit Stimme und Bild.</p>
-      <div class="btns"><a class="btn btn-blood" href=\"""" + STREAM + """\" """ + _EXT + """>Jetzt streamen</a><a class="btn btn-ghost" href="/wiedergaenger-vol-1/">Nächstes Release · 04.12.2026</a></div>
+      <div class="btns"><a class="btn btn-blood" href=\"""" + STREAM + """\" """ + _EXT + """>Jetzt streamen</a><a class="btn btn-ghost" href="/wiedergaenger-vol-1/">Neu: Wiedergänger Vol. I</a></div>
     </div>
     """ + _COVER.format(alt="Single-Cover „Uhrwerk aus Blut“ von Code Chaos: ein goldenes, mechanisches Herz in einem Ziffernblatt, aus dem Blut tropft", cap="Single-Cover · Bild mit KI erstellt") + """
   </div>
@@ -106,7 +108,7 @@ RELEASE_PAGES = {
   <div class="wrap">
     <h2 id="mehr-t">Mehr von Code Chaos</h2>
     <div class="cards">
-      <div class="card"><div class="bpm">Ankündigung · 04.12.2026</div><h3>Wiedergänger Vol. I</h3><p>Was nicht ruhen will: Remix-Release mit fünf Tracks.</p><a class="more" href="/wiedergaenger-vol-1/">Zum Release →</a></div>
+      <div class="card"><div class="bpm">Erschienen · 04.12.2026</div><h3>Wiedergänger Vol. I</h3><p>Was nicht ruhen will: Remix-Release mit fünf Tracks, kostenloser Download.</p><a class="more" href="/wiedergaenger-vol-1/">Zum Release →</a></div>
       <div class="card"><div class="bpm">Code Chaos Audio · Gumroad</div><h3>Plugins</h3><p>Crucible, Kick+Bass Engine, Shardstep, Chaos FM und mehr. Zu jedem Bezahl-Plugin gibt es eine kostenlose Demo.</p><a class="more" href="/plugins/">Alle Plugins →</a></div>
       <div class="card"><div class="bpm">Code Chaos Mastering · ab 79 €</div><h3>Mastering</h3><p>Für Psytrance, Hitech und Psycore: Stereo 79 €, Stem 129 €, EP 349 €, Album 629 €.</p><a class="more" href="/mastering/">Zum Mastering →</a></div>
     </div>
@@ -123,7 +125,7 @@ RELEASE_PAGES = {
    "faq": [
      ("When was \"Uhrwerk aus Blut\" released?", "On 30 October 2026 on Abstract Sound Design. The single is available on all major streaming platforms: <a href=\"" + STREAM + "\">listen now</a>."),
      ("What is \"Uhrwerk aus Blut\" about?", "A heart that beats too fast and a clockwork that bleeds. The story is told in five scenes: Prologue, The Clock, The Mirror, The Blood and Return."),
-     ("What comes after \"Uhrwerk aus Blut\"?", "The next release is <a href=\"/en/wiedergaenger-vol-1/\">Wiedergänger Vol. I · Was nicht ruhen will</a>, a remix release with five tracks, out on 4 December 2026."),
+     ("What came after \"Uhrwerk aus Blut\"?", "On 4 December 2026 Code Chaos released <a href=\"/en/wiedergaenger-vol-1/\">Wiedergänger Vol. I · Was nicht ruhen will</a>, a remix release with five tracks, as a free download on Bandcamp."),
    ],
    "body": """<main id="main">
 <div class="wrap crumbs"><nav aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/#releases">Releases</a></li><li aria-current="page">Uhrwerk aus Blut</li></ol></nav></div>
@@ -135,7 +137,7 @@ RELEASE_PAGES = {
       <div class="rule rule-left" aria-hidden="true"><i></i></div>
       <p class="lead">A heart that beats too fast. A clockwork that bleeds.<br><span lang="de">„Ein Herz, das zu schnell schlägt. Ein Uhrwerk, das blutet.“</span></p>
       <p class="answer">"Uhrwerk aus Blut" (Clockwork of Blood) is the single by Code Chaos, released on <time datetime="2026-10-30">30 October 2026</time> on Abstract Sound Design and available on all major streaming platforms. It is the first release of the era Code Chaos calls <strong>New Psychedelic Death Art</strong>: darker, narrative, with voice and image.</p>
-      <div class="btns"><a class="btn btn-blood" href=\"""" + STREAM + """\" """ + _EXT + """>Listen now</a><a class="btn btn-ghost" href="/en/wiedergaenger-vol-1/">Next release · 4 Dec 2026</a></div>
+      <div class="btns"><a class="btn btn-blood" href=\"""" + STREAM + """\" """ + _EXT + """>Listen now</a><a class="btn btn-ghost" href="/en/wiedergaenger-vol-1/">New: Wiedergänger Vol. I</a></div>
     </div>
     """ + _COVER.format(alt="Cover of the single Uhrwerk aus Blut by Code Chaos: a golden mechanical heart inside a clock face, dripping blood", cap="Single cover · Artwork created with AI") + """
   </div>
@@ -171,7 +173,7 @@ RELEASE_PAGES = {
   <div class="wrap">
     <h2 id="more-t">More from Code Chaos</h2>
     <div class="cards">
-      <div class="card"><div class="bpm">Announcement · 4 Dec 2026</div><h3>Wiedergänger Vol. I</h3><p>Was nicht ruhen will: a remix release with five tracks.</p><a class="more" href="/en/wiedergaenger-vol-1/">See the release →</a></div>
+      <div class="card"><div class="bpm">Out now · 4 Dec 2026</div><h3>Wiedergänger Vol. I</h3><p>Was nicht ruhen will: a remix release with five tracks, free download.</p><a class="more" href="/en/wiedergaenger-vol-1/">See the release →</a></div>
       <div class="card"><div class="bpm">Code Chaos Audio · Gumroad</div><h3>Plugins</h3><p>Crucible, Kick+Bass Engine, Shardstep, Chaos FM and more. Every paid plugin has a free demo.</p><a class="more" href="/plugins/">All plugins (German) →</a></div>
       <div class="card"><div class="bpm">Code Chaos Mastering · from €79</div><h3>Mastering</h3><p>For psytrance, hitech and psycore: stereo €79, stem €129, EP €349, album €629.</p><a class="more" href="/en/mastering/">Mastering →</a></div>
     </div>
@@ -186,22 +188,23 @@ RELEASE_PAGES = {
   "de": {
    "nav": "Wiedergänger Vol. I",
    "title": "Wiedergänger Vol. I · Was nicht ruhen will · Code Chaos",
-   "desc": "Wiedergänger Vol. I · Was nicht ruhen will: nächstes Release von Code Chaos: Remix-Release mit fünf Tracks am 04.12.2026. Tracklist, Link zuerst per Newsletter.",
+   "desc": "Wiedergänger Vol. I · Was nicht ruhen will von Code Chaos: fünf Remixe, seit 04.12.2026 auf Bandcamp. Kostenloser Download, Preis frei wählbar.",
    "og_alt": "Wiedergänger Vol. I · Was nicht ruhen will · Code Chaos · 04.12.2026",
    "faq": [
-     ("Wann erscheint „Wiedergänger Vol. I · Was nicht ruhen will“?", "Am 4. Dezember 2026."),
+     ("Ist „Wiedergänger Vol. I · Was nicht ruhen will“ schon erschienen?", "Ja, seit dem 4. Dezember 2026 auf Bandcamp: <a href=\"" + WG_BC + "\">jetzt hören und kostenlos herunterladen</a>. Den Preis wählst du selbst."),
      ("Welche Tracks sind auf „Wiedergänger Vol. I“?", "Fünf Tracks: Error 666, Antichrist, The Human Paradox, Abstrakte Musik und Rotten Soil."),
-     ("Wie bekomme ich den Link zum Release als Erstes?", "Über den Newsletter von Code Chaos: Der Link kommt dort zuerst. <a href=\"/#newsletter\">Zum Newsletter</a>."),
+     ("Was kostet der Download?", "Nichts, wenn du nicht willst: Auf Bandcamp ist der Preis frei wählbar, ab 0 €. Den Download gibt es als MP3, FLAC und in weiteren Formaten."),
    ],
    "body": """<main id="main">
 <div class="wrap crumbs"><nav aria-label="Breadcrumb"><ol><li><a href="/">Startseite</a></li><li><a href="/releases/">Releases</a></li><li aria-current="page">Wiedergänger Vol. I</li></ol></nav></div>
 <section class="s-hero">
   <div class="wrap narrow">
-    <span class="eyebrow">Ankündigung · Remix-Release · <time datetime="2026-12-04">04.12.2026</time></span>
+    <span class="eyebrow">Jetzt erschienen · Remix-Release · <time datetime="2026-12-04">04.12.2026</time></span>
     <h1>Wiedergänger Vol. I <span class="h1-sub">Was nicht ruhen will</span></h1>
     <div class="rule" aria-hidden="true"><i></i></div>
-    <p class="answer">„Wiedergänger Vol. I · Was nicht ruhen will“ ist das nächste Release von Code Chaos: ein Remix-Release mit fünf Tracks, das am <time datetime="2026-12-04">4. Dezember 2026</time> erscheint.</p>
-    <div class="btns"><a class="btn btn-blood" href="/#newsletter">Link zuerst per Newsletter</a><a class="btn btn-ghost" href="/uhrwerk-aus-blut/">Jetzt hören: Uhrwerk aus Blut</a></div>
+    <p class="answer">„Wiedergänger Vol. I · Was nicht ruhen will“ ist das neue Release von Code Chaos: ein Remix-Release mit fünf Tracks, erschienen am <time datetime="2026-12-04">4. Dezember 2026</time> auf Bandcamp, als kostenloser Download mit frei wählbarem Preis.</p>
+    <p class="lead">Fünf alte Tracks, die nicht ruhen wollen, neu gebaut als New Psychedelic Death Art: 185 bis 280 BPM, am Ende bricht „Rotten Soil“ von Code Pandorum aus der Erde.</p>
+    <div class="btns"><a class="btn btn-blood" href=\"""" + WG_BC + """\" """ + _EXT + """>Kostenlos auf Bandcamp ↗</a><a class="btn btn-ghost" href="/uhrwerk-aus-blut/">Jetzt hören: Uhrwerk aus Blut</a></div>
   </div>
 </section>
 <section class="alt" aria-labelledby="tracks-t">
@@ -212,7 +215,9 @@ RELEASE_PAGES = {
       <tr><th scope="row">Artist</th><td>Code Chaos</td></tr>
       <tr><th scope="row">Release</th><td><time datetime="2026-12-04">4. Dezember 2026</time></td></tr>
       <tr><th scope="row">Format</th><td>Remix-Release · 5 Tracks</td></tr>
+      <tr><th scope="row">Download</th><td><a href=\"""" + WG_BC + """\" """ + _EXT + """>Bandcamp</a> · Preis frei wählbar, ab 0 €</td></tr>
     </tbody></table></div>
+    <div class="btns"><a class="btn btn-blood" href=\"""" + WG_BC + """\" """ + _EXT + """>Kostenlos herunterladen ↗</a></div>
   </div>
 </section>
 <section aria-labelledby="faq-t">
@@ -223,7 +228,7 @@ RELEASE_PAGES = {
 </section>
 <section class="alt" aria-labelledby="bis-t">
   <div class="wrap">
-    <h2 id="bis-t">Bis zum 4. Dezember</h2>
+    <h2 id="bis-t">Mehr von Code Chaos</h2>
     <div class="cards">
       <div class="card"><div class="bpm">Erschienen · 30.10.2026</div><h3>Uhrwerk aus Blut</h3><p>Die aktuelle Single von Code Chaos auf Abstract Sound Design, erzählt in fünf Szenen.</p><a class="more" href="/uhrwerk-aus-blut/">Zur Single →</a></div>
       <div class="card"><div class="bpm">Code Chaos Audio · Gumroad</div><h3>Plugins</h3><p>Crucible, Kick+Bass Engine, Shardstep, Chaos FM und mehr. Zu jedem Bezahl-Plugin gibt es eine kostenlose Demo.</p><a class="more" href="/plugins/">Alle Plugins →</a></div>
@@ -236,23 +241,24 @@ RELEASE_PAGES = {
   },
   "en": {
    "nav": "Wiedergänger Vol. I",
-   "title": "Wiedergänger Vol. I · Code Chaos remix release, 4 Dec 2026",
-   "desc": "Wiedergänger Vol. I · Was nicht ruhen will: the next Code Chaos release: five remix tracks, out 4 December 2026. Tracklist and link first via newsletter.",
+   "title": "Wiedergänger Vol. I · Code Chaos remix release, out now",
+   "desc": "Wiedergänger Vol. I · Was nicht ruhen will by Code Chaos: five remixes, out now on Bandcamp since 4 Dec 2026. Free download, name your price.",
    "og_alt": "Wiedergänger Vol. I · Was nicht ruhen will · Code Chaos · 4 December 2026",
    "faq": [
-     ("When is \"Wiedergänger Vol. I · Was nicht ruhen will\" released?", "On 4 December 2026."),
+     ("Is \"Wiedergänger Vol. I · Was nicht ruhen will\" out yet?", "Yes, since 4 December 2026 on Bandcamp: <a href=\"" + WG_BC + "\">listen and download it for free</a>. You choose the price."),
      ("Which tracks are on \"Wiedergänger Vol. I\"?", "Five tracks: Error 666, Antichrist, The Human Paradox, Abstrakte Musik and Rotten Soil."),
-     ("How do I get the release link first?", "Through the Code Chaos newsletter: the link goes out there first. <a href=\"/#newsletter\">Newsletter sign-up (German page)</a>."),
+     ("How much is the download?", "Nothing, unless you want to pay: on Bandcamp it is name your price, starting at €0. The download comes as MP3, FLAC and other formats."),
    ],
    "body": """<main id="main">
 <div class="wrap crumbs"><nav aria-label="Breadcrumb"><ol><li><a href="/en/">Home</a></li><li><a href="/en/#releases">Releases</a></li><li aria-current="page">Wiedergänger Vol. I</li></ol></nav></div>
 <section class="s-hero">
   <div class="wrap narrow">
-    <span class="eyebrow">Announcement · remix release · <time datetime="2026-12-04">4 Dec 2026</time></span>
+    <span class="eyebrow">Out now · remix release · <time datetime="2026-12-04">4 Dec 2026</time></span>
     <h1>Wiedergänger Vol. I <span class="h1-sub" lang="de">Was nicht ruhen will</span></h1>
     <div class="rule" aria-hidden="true"><i></i></div>
-    <p class="answer">"Wiedergänger Vol. I · Was nicht ruhen will" is the next release by Code Chaos: a remix release with five tracks, out on <time datetime="2026-12-04">4 December 2026</time>.</p>
-    <div class="btns"><a class="btn btn-blood" href="/#newsletter">Get the link first (newsletter)</a><a class="btn btn-ghost" href="/en/uhrwerk-aus-blut/">Listen now: Uhrwerk aus Blut</a></div>
+    <p class="answer">"Wiedergänger Vol. I · Was nicht ruhen will" is the new release by Code Chaos: a remix release with five tracks, out since <time datetime="2026-12-04">4 December 2026</time> on Bandcamp as a free download, name your price.</p>
+    <p class="lead">Five old tracks that refuse to rest, rebuilt as New Psychedelic Death Art: 185 to 280 BPM, and at the end Code Pandorum's "Rotten Soil" breaks out of the earth.</p>
+    <div class="btns"><a class="btn btn-blood" href=\"""" + WG_BC + """\" """ + _EXT + """>Free on Bandcamp ↗</a><a class="btn btn-ghost" href="/en/uhrwerk-aus-blut/">Listen now: Uhrwerk aus Blut</a></div>
   </div>
 </section>
 <section class="alt" aria-labelledby="tracks-t">
@@ -263,7 +269,9 @@ RELEASE_PAGES = {
       <tr><th scope="row">Artist</th><td>Code Chaos</td></tr>
       <tr><th scope="row">Release date</th><td><time datetime="2026-12-04">4 December 2026</time></td></tr>
       <tr><th scope="row">Format</th><td>Remix release · 5 tracks</td></tr>
+      <tr><th scope="row">Download</th><td><a href=\"""" + WG_BC + """\" """ + _EXT + """>Bandcamp</a> · name your price, from €0</td></tr>
     </tbody></table></div>
+    <div class="btns"><a class="btn btn-blood" href=\"""" + WG_BC + """\" """ + _EXT + """>Free download ↗</a></div>
   </div>
 </section>
 <section aria-labelledby="faq-t">
@@ -274,7 +282,7 @@ RELEASE_PAGES = {
 </section>
 <section class="alt" aria-labelledby="until-t">
   <div class="wrap">
-    <h2 id="until-t">Until 4 December</h2>
+    <h2 id="until-t">More from Code Chaos</h2>
     <div class="cards">
       <div class="card"><div class="bpm">Out now · 30 Oct 2026</div><h3>Uhrwerk aus Blut</h3><p>The current single by Code Chaos on Abstract Sound Design, told in five scenes.</p><a class="more" href="/en/uhrwerk-aus-blut/">See the single →</a></div>
       <div class="card"><div class="bpm">Code Chaos Audio · Gumroad</div><h3>Plugins</h3><p>Crucible, Kick+Bass Engine, Shardstep, Chaos FM and more. Every paid plugin has a free demo.</p><a class="more" href="/plugins/">All plugins (German) →</a></div>

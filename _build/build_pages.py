@@ -395,12 +395,13 @@ def release_ld(slug, lang, url):
                "datePublished": "2026-10-30", "byArtist": artist, "recordLabel": asd, "url": url,
                "image": BASE + "/images/uhrwerk-aus-blut/cover-1600.jpg", "numTracks": 1, "track": {"@id": BASE + "/#uhrwerk-aus-blut"}}
         return [rec, alb], BASE + "/#uhrwerk-aus-blut"
-    from content_releases import WG_TRACKS
+    from content_releases import WG_TRACKS, WG_BC
     alb = {"@type": "MusicAlbum", "@id": BASE + "/wiedergaenger-vol-1/#album", "name": "Wiedergänger Vol. I · Was nicht ruhen will",
            "alternateName": "Wiedergänger Vol. I", "albumProductionType": "https://schema.org/RemixAlbum",
-           "datePublished": "2026-12-04", "byArtist": artist, "url": url, "numTracks": len(WG_TRACKS),
-           "description": ("Remix-Release von Code Chaos mit fünf Tracks, erscheint am 04.12.2026." if lang == "de"
-                           else "Remix release by Code Chaos with five tracks, out 4 December 2026."),
+           "datePublished": "2026-12-04", "byArtist": artist, "url": url, "sameAs": [WG_BC], "numTracks": len(WG_TRACKS),
+           "description": ("Remix-Release von Code Chaos mit fünf Tracks, erschienen am 04.12.2026 auf Bandcamp, kostenloser Download." if lang == "de"
+                           else "Remix release by Code Chaos with five tracks, out since 4 December 2026 on Bandcamp, free download."),
+           "potentialAction": {"@type": "ListenAction", "name": "Jetzt hören" if lang == "de" else "Listen now", "target": WG_BC},
            "track": {"@type": "ItemList", "numberOfItems": len(WG_TRACKS), "itemListElement": [
                {"@type": "ListItem", "position": i + 1, "item": {"@type": "MusicRecording", "name": t, "byArtist": {"@id": ARTIST}}}
                for i, t in enumerate(WG_TRACKS)]}}
