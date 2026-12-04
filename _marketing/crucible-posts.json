@@ -478,5 +478,25 @@
   "image": "https://codechaos-official.de/images/social/rot-industrial-talking.jpg",
   "caption": "How do you make an FM bass talk? Move the vowel, not the cutoff.\n\nA normal filter sweep sounds like wah. A formant filter shapes vowels, and when something moves the vowel, the sound starts to speak. Here is how Valve Speech from Hitech FM Industrial (Vital) is built:\n1. 2-op FM at ratio 2:1, depth 44 %, with a short FM burst on the attack (107 ms).\n2. Formant filter instead of a low-pass: X 0.29, Y 0.40, resonance 88 %.\n3. LFO 1 at 3.04 Hz on formant X (the vowel), amount 47 %.\n4. Mod wheel on formant Y, 19 %, to push the mouth open while you play.\n5. Soft clip 11 dB at 79 % wet to glue it.\n\nTip: sync the LFO to 1/8 or 1/16 at your tempo and the bass talks in time.\n\nFM-Bass zum Sprechen bringen: Formant-Filter statt Tiefpass, LFO auf den Vokal (X), Mod Wheel auf Y. Alle Werte stammen aus dem echten Preset Valve Speech.\n\n#hitech #psycore #vital #fmsynthesis #sounddesign",
   "short": "Make an FM bass talk: formant filter instead of a low-pass, LFO on the vowel, mod wheel on Y. Real values from Valve Speech in Hitech FM Industrial for Vital."
+ },
+ {
+  "id": "last-rave-teil-05",
+  "date": "2026-12-08",
+  "image": "https://codechaos-official.de/images/social/last-rave-teil-05.jpg",
+  "video": "https://codechaos-official.de/images/social/last-rave-teil-05.mp4",
+  "video_title": "LAST RAVE – Part 5: The Test",
+  "caption": "A patrol boot on the bunker stairs. Mira says: “Play me something faster than 200.” Kai has never gone that fast. ⚡\nThe sounds from LAST RAVE: link in bio.\n\nEin Stiefel der Patrouille auf der Bunkertreppe. Mira sagt: „Spiel mir was. Schneller als 200.“ So schnell war Kai noch nie.\nDie Sounds aus LAST RAVE: Link in Bio.\n\n⚠️ Contains flashing lights / Enthält Lichtblitze.\nImage created with AI / Bild mit KI erstellt.\n\n#hitech #psycore #lastrave",
+  "lang": "en",
+  "short": "A patrol boot on the bunker stairs. Mira says: “Play me something faster than 200.” Kai has never gone that fast. ⚡",
+  "reel": true,
+  "ki": true,
+  "youtube_description": "A patrol boot on the bunker stairs. Mira says: “Play me something faster than 200.” Kai has never gone that fast. ⚡\nThe sounds from LAST RAVE: link in bio.\n\nEin Stiefel der Patrouille auf der Bunkertreppe. Mira sagt: „Spiel mir was. Schneller als 200.“ So schnell war Kai noch nie.\nDie Sounds aus LAST RAVE: Link in Bio.\n\n⚠️ Contains flashing lights / Enthält Lichtblitze.\nImage created with AI / Bild mit KI erstellt.",
+  "youtube_tags": [
+   "LAST RAVE",
+   "Hitech",
+   "Psytrance",
+   "Horrorstory",
+   "Code Chaos"
+  ]
  }
 ]
